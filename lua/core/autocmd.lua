@@ -18,7 +18,7 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   -- Define a função de callback que será executada quando o evento 'TextYankPost' ocorrer
   callback = function()
     -- Chama a função que destaca o texto copiado
-    vim.hl.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
