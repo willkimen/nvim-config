@@ -50,8 +50,6 @@ require("mini.files").setup({
     filter = function(fs_entry)
       -- Nomes específicos de arquivos e diretórios que devem ser ocultados.
       local excluded_names = {
-        [".env"] = true,
-        [".git"] = true,
         ["__pycache__"] = true,
       }
 
